@@ -1,0 +1,14 @@
+# Certificates (generated during install)
+wazuh-docker/single-node/config/wazuh_indexer_ssl_certs/
+
+# Environment files with secrets
+.env
+CREDENTIALS.txt
+
+# Docker artifacts
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+wazuh-docker/
