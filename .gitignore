@@ -13,3 +13,9 @@ CREDENTIALS.txt
 Thumbs.db
 wazuh-docker/
 wazuh-docker/
+shuffle-database/
+config/wazuh_indexer_ssl_certs/
+config-templates/
+docker-compose-opensoc-v1.yml
+*.tlog
+*.lock
